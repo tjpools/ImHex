@@ -1,0 +1,43 @@
+# Build artifacts
+examples/*/hello
+examples/*/client
+examples/*/file_ops
+examples/*/crypto
+
+# Generated binary files (keep for analysis examples)
+# We'll keep these as they're educational:
+# examples/03-file-manipulation/*.clry
+# examples/03-file-manipulation/*.dat
+# examples/04-crypto-demo/*.dat
+
+# Object files
+*.o
+*.obj
+
+# Executables (except our examples)
+*.exe
+*.out
+a.out
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log

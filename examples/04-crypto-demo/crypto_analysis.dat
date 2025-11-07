@@ -1,0 +1,20 @@
+CRYPT_FILE_V1
+SECTION_1
+METHOD:XOR
+:0#t&,k$y,WS@P7r45'<>, y9]BV1+)$;(-*516QS["> #=<~
+END_SECTION_1
+SECTION_2
+METHOD:CAESAR
+Ipuhyf huhsfzpz dpao PtOle ylclhsz lujyfwapvu whaalyuz.
+END_SECTION_2
+SECTION_3
+METHOD:ROT13
+KBE pvcure vf fvzcyr ohg qrzbafgengrf onfvp pbaprcgf.
+END_SECTION_3
+SECTION_4
+METHOD:AES_SIM
+æ•wŠ›¡Ú>5)±»N’±ÍÐc•Þ±ˆ*0>¶P¤@¼”ƒy–Ó«Û3,>¿¬KÂ¸Ø—y”Ò¶À*6s
+END_SECTION_4
+INTEGRITY_HASH
+üxU–
+END_FILE
